@@ -37,45 +37,48 @@ In-class activities and coursework submissions
 ## 🗂️ Lab Modules & Practical Assignments (TPs)
 
 | Lab / Assignment | Topic | Key Techniques & Concepts | Status | Link |
-| :--- | :--- | :--- | :---: | :---: |
-| **TP 01** | Introduction to PyTorch | Tensors, Gradients, Broadcasting, Autograd | Completed | [View Notebook](./TP_AI_Week1/TP1_e20230118.ipynb) |
-
-
-
+| :--- | :--- | :--- | :---: | :--- |
+| **TP 01** | Introduction to PyTorch | Tensors, gradients, broadcasting, autograd | Completed | [Notebook](./TP_AI_Week1/TP1_e20230118.ipynb) |
+| **TP 02** | Deep Networks for Odd–Even Classification | Forward and backward propagation, network depth, error analysis | Completed | [Notebook](./TP_AI_Week2/TP2_NUON_CHANVATHANA_I4_AMSB.ipynb) · [Class activity](./TP_AI_Week2/TP2_DeepNN_Step_by_Step_Class_activity_G3.ipynb) |
+| **TP 03** | Initialization and Regularization | Weight initialization, L2 regularization, dropout | Completed | [Notebook](./TP_AI_Week3/TP3_Initialization_Regularization.ipynb) |
+| **TP 04** | Optimization with Mini-Batch SGD | Mini-batches, momentum, training curves | Completed | [Notebook](./TP_AI_Week4/TP4_Optimization_e20230118.ipynb) |
+| **TP 05** | CNNs on CIFAR-10 | LeNet-5, MLP comparison, image shifts, pixel permutation | Completed | [Homework notebook](./TP_AI_Week5/TP5_Homework_e20230118.ipynb) · [Exercise PDF](./TP_AI_Week5/TP5%20Homework.pdf) · [Teacher notebook](./TP_AI_Week5/TP5_CNN_LeNet.ipynb) |
 
 ---
 
 ## 📁 Project Structure
 
-```bash
 ```text
 TP-AI-Project-Assignments/
-├── 📂 Lecturer_Course/              # Course lecture slides & resources
-│   ├── 📄 Lesson1_Introduction-to-AI.pdf
-│   └── 📄 AI_Lecture_2_Neural_Foundations.pdf
-├── 📂 TP_AI_Week1/                  # Practical Lab 1
-│   └── 📓 TP1_e20230118.ipynb       # Introduction to PyTorch, Tensors & Autograd
-├── 📂 TP_AI_Week2/                  # Practical Lab 2: Deep Neural Networks
-│   ├── 📓 TP2_DeepNN_Step_by_Step_Class_activity_G3.ipynb
-│   │                                  # In-class Deep Neural Network exercises
-│   └── 📓 TP2_NUON_CHANVATHANA_I4_AMSB.ipynb
-│                                      # Odd or Even Classification (Tasks 1–6)
-├── 📂 TP_AI_Week3/                  # Practical Lab 3
-├── 📄 requirements.txt              # Core project dependencies
-└── 📄 README.md                     # Course documentation & progress overview
-```
+├── Lecturer_Course/               # Lecture slides and references
+├── TP_AI_Week1/                   # Introduction to PyTorch
+│   └── TP1_e20230118.ipynb
+├── TP_AI_Week2/                   # Deep neural networks
+│   ├── TP2_DeepNN_Step_by_Step_Class_activity_G3.ipynb
+│   └── TP2_NUON_CHANVATHANA_I4_AMSB.ipynb
+├── TP_AI_Week3/                   # Initialization and regularization
+│   └── TP3_Initialization_Regularization.ipynb
+├── TP_AI_Week4/                   # Optimization
+│   ├── README.md
+│   └── TP4_Optimization_e20230118.ipynb
+├── TP_AI_Week5/                   # Convolutional neural networks
+│   ├── TP5 Homework.pdf
+│   ├── TP5_CNN_LeNet.ipynb
+│   └── TP5_Homework_e20230118.ipynb
+├── .gitignore
+├── README.md
+└── requirements.txt
 ```
 
-```
 ## 🚀 Quickstart
 
-Clone and set up the development environment locally:
+Clone the repository, install the project dependencies, and open JupyterLab.
 
 ```bash
-git clone [https://github.com/NuonChavathana/TP-AI-Project-Assignments.git](https://github.com/NuonChavathana/TP-AI-Project-Assignments.git)
+git clone https://github.com/NuonChavathana/TP-AI-Project-Assignments.git
 cd TP-AI-Project-Assignments
 python3 -m venv venv
 source venv/bin/activate
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 jupyter lab
-
+```
